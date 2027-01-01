@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="The Avalanche Entertainment — independent music distribution and artist services.">
+<title>The Avalanche Entertainment | Music Distribution</title>
+<style>
+:root{--gold:#d7ad55;--gold2:#f1d58d;--bg:#080808;--panel:#141414;--muted:#a7a7a7;--line:#292929}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f5f2eb;font:16px/1.55 Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:5;background:#080808ed;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:900;letter-spacing:1.5px}.brand span{color:var(--gold)}.navlinks{display:flex;gap:22px;color:#ccc;font-size:14px}
+.btn{display:inline-block;border:0;border-radius:5px;background:var(--gold);color:#111;font-weight:800;padding:12px 18px;cursor:pointer}
+.btn.outline{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+.hero{padding:92px 0 78px;background:radial-gradient(ellipse at 75% 20%,#4b3718 0,transparent 36%),linear-gradient(120deg,#090909,#15110a 65%,#080808);border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;font-weight:800}.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.02;max-width:780px;margin:18px 0}.hero p{max-width:620px;color:#c4c0b8;font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+section{padding:68px 0}.section-title{font-size:30px;margin:0 0 10px}.sub{color:var(--muted);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:23px}.card h3{margin:8px 0;color:var(--gold2)}.card p{color:#b9b6af;margin-bottom:0}.num{color:var(--gold);font-size:12px;letter-spacing:2px;font-weight:bold}
+.steps{counter-reset:s}.step{position:relative;padding-left:54px}.step:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;border:1px solid var(--gold);color:var(--gold);border-radius:50%;width:34px;height:34px;display:grid;place-items:center;font-weight:bold}
+.band{background:#111;border-block:1px solid var(--line)}
+.formbox{max-width:760px;background:var(--panel);border:1px solid var(--line);padding:26px;border-radius:10px}
+label{display:block;font-size:13px;color:#d9d1c0;margin:13px 0 6px}input,select,textarea{width:100%;background:#090909;color:#fff;border:1px solid #38342b;border-radius:5px;padding:12px;font:inherit}textarea{min-height:90px}
+.notice{font-size:13px;color:#aaa;background:#0d0d0d;border-left:3px solid var(--gold);padding:12px;margin-top:16px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:#96928a;font-size:13px}
+.hidden{display:none}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.tab{background:#222;color:#ddd;border:1px solid #333;padding:9px 13px;border-radius:5px;cursor:pointer}.tab.active{background:var(--gold);color:#111}
+.status{color:var(--gold);font-size:13px}
+@media(max-width:760px){.navlinks{display:none}.grid{grid-template-columns:1fr}.hero{padding:68px 0 58px}section{padding:50px 0}}
+</style></head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#home">THE AVALANCHE <span>ENTERTAINMENT</span></a><div class="navlinks"><a href="#services">Services</a><a href="#process">How it works</a><a href="#submit">Submit music</a><a href="#portal">Portal</a></div><a class="btn" href="#submit">Submit a release</a></nav></div></header>
+<main id="home">
+<div class="hero"><div class="wrap"><div class="eyebrow">INDEPENDENT MUSIC. GLOBAL AMBITION.</div><h1>Your sound.<br><span style="color:var(--gold)">Your next level.</span></h1><p>The Avalanche Entertainment supports independent artists with release preparation, music distribution coordination and artist services.</p><div class="actions"><a class="btn" href="#submit">Start a release</a><a class="btn outline" href="#services">Explore services</a></div></div></div>
+<section id="services"><div class="wrap"><div class="eyebrow">WHAT WE DO</div><h2 class="section-title">Artist-first music services</h2><p class="sub">A clear home for your music releases and artist journey.</p><div class="grid">
+<div class="card"><div class="num">01 / RELEASES</div><h3>Release submissions</h3><p>Send your track details, artwork and release information for review.</p></div>
+<div class="card"><div class="num">02 / DELIVERY</div><h3>Distribution coordination</h3><p>Prepare approved releases for delivery through an authorised distribution partner.</p></div>
+<div class="card"><div class="num">03 / ARTIST CARE</div><h3>Artist support</h3><p>Get help with metadata, release planning and campaign preparation.</p></div></div></div></section>
+<section class="band" id="process"><div class="wrap"><div class="eyebrow">THE PROCESS</div><h2 class="section-title">From upload to release plan</h2><div class="grid">
+<div class="card step"><h3>Submit</h3><p>Provide artist, track and release details.</p></div><div class="card step"><h3>Review</h3><p>The team checks the submission and follows up if anything is missing.</p></div><div class="card step"><h3>Prepare</h3><p>Approved music is prepared for delivery via a connected distributor.</p></div></div></div></section>
+<section id="submit"><div class="wrap"><div class="eyebrow">ARTIST INTAKE</div><h2 class="section-title">Submit your music</h2><p class="sub">This starter form demonstrates the submission flow. It does not upload audio or send data to a server yet.</p>
+<form class="formbox" id="releaseForm"><label>Artist name *</label><input required name="artist" placeholder="Your artist name"><label>Email address *</label><input required type="email" name="email" placeholder="you@example.com"><label>Track / release title *</label><input required name="title" placeholder="Release title"><label>Release type</label><select name="type"><option>Single</option><option>EP</option><option>Album</option></select><label>Preferred release date</label><input type="date" name="date"><label>Notes for the team</label><textarea name="notes" placeholder="Genre, featured artists, special notes..."></textarea><button class="btn" type="submit" style="margin-top:18px">Review submission</button><div class="notice" id="formNotice">Demo only: submissions are not transmitted or stored. Connect a secure backend before accepting real artist data.</div></form></div></section>
+<section class="band" id="portal"><div class="wrap"><div class="eyebrow">ACCOUNT AREA CONCEPT</div><h2 class="section-title">Artist & administrator portal</h2><p class="sub">A front-end preview of the two access areas. Secure accounts and permissions need backend setup.</p>
+<div class="tabs"><button class="tab active" data-panel="artist">Artist view</button><button class="tab" data-panel="admin">Administrator view</button></div>
+<div class="grid" id="artistPanel"><div class="card"><div class="num">ARTIST DASHBOARD</div><h3>My releases</h3><p>View draft, submitted, approved and delivered releases.</p></div><div class="card"><div class="num">UPLOAD CENTRE</div><h3>Submit audio & artwork</h3><p>Upload WAV audio, cover art and required release metadata once secure storage is connected.</p></div><div class="card"><div class="num">ACCOUNT</div><h3>Artist profile</h3><p>Manage profile details, collaborators and contact information.</p></div></div>
+<div class="grid hidden" id="adminPanel"><div class="card"><div class="num">ADMIN WORKSPACE</div><h3>Review submissions</h3><p>Check metadata, artwork and release readiness.</p></div><div class="card"><div class="num">CATALOGUE</div><h3>Manage releases</h3><p>Track release status and maintain the catalogue.</p></div><div class="card"><div class="num">ARTIST MANAGEMENT</div><h3>Manage accounts</h3><p>Approve artist access and handle support requests.</p></div></div>
+<div class="notice">Security note: these are preview panels, not real login-protected dashboards. Do not enter passwords or confidential information here.</div></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> The Avalanche Entertainment. All rights reserved. <span style="float:right;color:var(--gold)">Built for independent artists.</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById('artistPanel').classList.toggle('hidden',b.dataset.panel!=='artist');document.getElementById('adminPanel').classList.toggle('hidden',b.dataset.panel!=='admin')}));
+document.getElementById('releaseForm').addEventListener('submit',e=>{e.preventDefault();const d=Object.fromEntries(new FormData(e.target));document.getElementById('formNotice').textContent='Preview created for '+d.artist+' — “'+d.title+'”. This demo has not sent or saved your submission.';});
+</script></body></html>
